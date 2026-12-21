@@ -2,6 +2,7 @@ package com.lifesaving.alert
 
 import android.Manifest
 import android.annotation.SuppressLint
+import android.content.Context
 import android.content.Intent
 import android.location.Location
 import android.location.LocationManager
@@ -692,7 +693,7 @@ private fun SosScreen() {
 
 @SuppressLint("MissingPermission")
 private fun lastKnownLocation(context: android.content.Context): Location? {
-    val manager = context.getSystemService(ComponentActivity.LOCATION_SERVICE) as? LocationManager ?: return null
+    val manager = context.getSystemService(Context.LOCATION_SERVICE) as? LocationManager ?: return null
     return try {
         listOf(LocationManager.GPS_PROVIDER, LocationManager.NETWORK_PROVIDER)
             .filter { manager.isProviderEnabled(it) }
