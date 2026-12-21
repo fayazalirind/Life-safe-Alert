@@ -4,10 +4,10 @@ An Android emergency preparedness app built with Kotlin, Jetpack Compose, and Ma
 
 ## Build
 
-Requirements: JDK 17, Android SDK Platform 35, and Gradle 8.9.
+Requirements: JDK 17 and Android SDK Platform 35.
 
 ```sh
-gradle assembleDebug
+./gradlew assembleDebug
 ```
 
 The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
@@ -19,8 +19,8 @@ The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
 - SOS dialer shortcuts for 112, 911, 1122, and 999, plus a user-initiated share message.
 - English, Sindhi, and Urdu localization.
 
-## Automated builds and release
+## Automated builds
 
-GitHub Actions builds the debug APK on pushes to `main` and on manual runs. The APK is available as the `app-debug` workflow artifact and is attached to the `v1.0.0` GitHub Release.
+GitHub Actions builds the debug APK on pushes to `main` and on manual runs. The APK is available as the `LifeSavingAlert-APK` workflow artifact.
 
 Live alerts need internet access. Weather alerts currently use fixed Karachi coordinates; emergency numbers and availability vary by location. This app does not replace official warnings or emergency services.
